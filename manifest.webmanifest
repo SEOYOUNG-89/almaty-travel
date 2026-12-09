@@ -1,6 +1,6 @@
 {
-  "name": "우리의 알마티 여행",
-  "short_name": "알마티 여행",
+  "name": "엄빠 카자흐 여행",
+  "short_name": "엄빠 카자흐 여행",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#f7f4ed",
